@@ -8,6 +8,7 @@
 | 進入本機 repo | `cd "<repo 名稱>"` |
 | 只設定這個 repo 的作者名稱 | `git config user.name "..."` |
 | 只設定這個 repo 的作者郵件 | `git config user.email "..."` |
+| 只設定這個 repo 的 pull 用合併整合 | `git config pull.rebase false` |
 | 查看改動狀態 | `git status` |
 | 查看尚未暫存的差異 | `git diff` |
 | 暫存指定檔案 | `git add analyze.py` |

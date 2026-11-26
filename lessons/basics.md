@@ -64,9 +64,9 @@ cd "<repo 名稱>"
 
 **常見錯誤** `Cannot find path` 或 `No such file or directory`。確認目前位於 clone 時的資料夾，並檢查名稱。
 
-## Windows｜設定這個 repo 的身分
+## Windows｜設定這個 repo
 
-這兩個設定會寫進 commit 的作者資訊。請把引號內的 `...` 換成自己的資料。登入 Git 平台時用的認證資訊另行處理。
+前兩個設定會寫進 commit 的作者資訊。請把引號內的 `...` 換成自己的資料。登入 Git 平台時用的認證資訊另行處理。第三個設定決定 `git pull` 怎麼整合更新。
 
 > [!IMPORTANT]
 > 設定時省略 `--global`。加上它會影響這台電腦上同一帳號的所有 repo。多人共用同一個系統帳號時，這兩項全域設定可能會被彼此覆蓋。
@@ -118,6 +118,33 @@ git config user.email "..."
 ```
 
 **常見錯誤** `not in a git directory`。先切換到剛 clone 的 repo 資料夾。
+
+### git config pull.rebase
+
+本機和遠端都有新 commit 時，沒有這項設定的 Git 可能會停下來，要你先選擇整合方式。設定後，`git pull` 一律用合併整合，衝突標記的方向也和[衝突](collaboration.html#衝突)的說明一致。
+
+**用途** 設定這個 repo 用合併的方式整合 `git pull` 取回的更新。
+
+```git
+git config pull.rebase false
+```
+
+| 片段 | 名詞 | 作用 |
+| --- | --- | --- |
+| `git` | 程式 | 啟動 Git。 |
+| `config` | 子命令 | 設定 Git 的行為或資訊。 |
+| `pull.rebase` | 設定名稱 | 決定 `git pull` 遇到兩邊都有新 commit 時，用哪種方式整合。 |
+| `false` | 設定值 | 不用 rebase，改用合併。 |
+
+**執行後會看到什麼**
+
+```output
+（成功時通常沒有輸出。）
+```
+
+**常見錯誤** `not in a git directory`。先切換到剛 clone 的 repo 資料夾。
+
+這三個設定只寫進目前這個 repo。Windows 和 Linux 上的 clone 是兩個獨立的 repo，兩邊都要各設定一次。
 
 ## Windows｜寫程式並存成版本
 
@@ -218,7 +245,7 @@ git commit -m "Add example to check sync"
  1 file changed, 1 insertion(+)
 ```
 
-**常見錯誤** `Author identity unknown`。回到本頁的身分設定。若顯示 `nothing to commit`，先用 `git status` 確認暫存區裡有要存的改動。
+**常見錯誤** `Author identity unknown`。回到本頁的 [git config user.name](#git-config-user-name) 和 [git config user.email](#git-config-user-email)。若顯示 `nothing to commit`，先用 `git status` 確認暫存區裡有要存的改動。
 
 練習時一次只改一件事。說明寫「為什麼改」。例如為了驗證兩台電腦有同步，這次加一個可執行的範例。
 
@@ -283,7 +310,7 @@ To <平台網址>/<你的帳號>/<repo 名稱>.git
 
 ## Linux｜pull 並執行
 
-第一次在 Linux 用同一個 repo 時，先照 [git clone](#git-clone) 取得 repo。切換到 repo 資料夾後再操作。
+第一次在 Linux 用同一個 repo 時，先照 [git clone](#git-clone) 取得 repo。切換到 repo 資料夾後，照 [git config user.name](#git-config-user-name) 起的三個設定再做一次，再開始操作。
 
 ### git pull
 

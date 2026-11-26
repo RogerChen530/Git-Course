@@ -55,5 +55,4 @@ node tools/check.mjs
 
 ## 審稿待確認
 
-- `TODO(確認)` 規格列出三個拓展平台分級。第四級的名稱與內容待確認。
 - 協作頁預留了合併請求的截圖位置。確認畫面可公開後，把截圖放進 `src/assets/`，再更新 `lessons/collaboration.md` 的相對圖片連結。

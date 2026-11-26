@@ -45,7 +45,7 @@ git restore analyze.py
 
 ### git pull --no-rebase
 
-如果兩邊都有新 commit，而 `git pull` 請你選擇整合方式，可以明確指定合併。
+如果兩邊都有新 commit，而 `git pull` 請你選擇整合方式，可以明確指定合併。已照[基本操作](basics.html#git-config-pull-rebase)設定 `pull.rebase false` 的 repo，不會遇到這個情況。
 
 **用途** 要求 Git 用合併方式整合本機和遠端的更新。
 
