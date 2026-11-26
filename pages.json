@@ -1,0 +1,21 @@
+[
+  {"id":"index","title":"首頁","group":"課程","kind":"home","description":"從 Windows push 到 Linux pull，跟著課程練習 Git。","keywords":"Git 入門 實驗室 Windows Linux GitHub"},
+  {"id":"glossary","title":"名詞表","group":"課程","description":"先讀懂一行指令，再自己組出下一行。","keywords":"程式 子命令 選項 選項值 引數 路徑 設定"},
+  {"id":"concepts","title":"核心觀念","group":"課程","description":"用三張圖看懂本機、遠端、暫存區與版本紀錄。","keywords":"工作區 暫存區 快照 歷史 commit"},
+  {"id":"basics","title":"基本操作","group":"課程","description":"在 Windows 上寫程式，push 到遠端，再到 Linux 主機 pull 並執行。","keywords":"第一次上課 clone config status diff add commit push pull log 密碼"},
+  {"id":"keep-out","title":"什麼東西不能 commit","group":"課程","description":"把程式碼放進 repo，把研究資料放在另外的資料區。","keywords":"資料 API key 憑證 .gitignore 檔案大小 git add ."},
+  {"id":"troubleshooting","title":"出錯時怎麼救","group":"課程","description":"先確認改動在哪裡，再選擇怎麼復原。","keywords":"restore amend revert log oneline 拒絕 衝突"},
+  {"id":"collaboration","title":"協作","group":"課程","description":"開分支、送合併請求，處理兩份改動之間的衝突。","keywords":"第二次上課 branch switch checkout origin conflict merge"},
+  {"id":"line-endings","title":"換行字元","group":"課程","description":"讓 Windows 寫的 .sh 在 Linux 上使用 LF。","keywords":"CRLF LF gitattributes command not found"},
+  {"id":"extensions","title":"拓展平台","group":"參考資料","description":"按使用風險查閱進階功能。","keywords":"進階 自學 rebase reset push --force"},
+  {"id":"stash","title":"暫存改動","group":"參考資料","parent":"extensions","description":"暫時收起尚未 commit 的改動。","keywords":"stash push pop list"},
+  {"id":"cherry-pick","title":"挑選 commit","group":"參考資料","parent":"extensions","description":"把指定的改動套用到目前分支。","keywords":"cherry-pick --abort"},
+  {"id":"advanced-log","title":"進階 git log","group":"參考資料","parent":"extensions","description":"用分支圖和路徑讀取版本紀錄。","keywords":"log graph all patch"},
+  {"id":"tags","title":"標記版本","group":"參考資料","parent":"extensions","description":"在重要的 commit 上加上可查詢的 tag。","keywords":"tag push 版本"},
+  {"id":"ignore-patterns","title":".gitignore 寫法","group":"參考資料","parent":"extensions","description":"用規則忽略不需要進版本紀錄的檔案。","keywords":"gitignore check-ignore ignored"},
+  {"id":"rebase","title":"rebase","group":"參考資料","parent":"extensions","description":"把本機的改動重新接到另一個版本後面。","keywords":"rebase --continue --abort 改寫歷史"},
+  {"id":"reset","title":"reset 的模式","group":"參考資料","parent":"extensions","description":"確認 reset 會改到哪一些區域，再處理本機版本。","keywords":"reset --soft --mixed --hard --merge --keep"},
+  {"id":"quick-basics","title":"基本速查表","group":"參考資料","kind":"print","description":"第一次上課的指令與復原方式。可列印成一張 A4。","keywords":"速查 列印 A4 status diff restore amend revert"},
+  {"id":"quick-collaboration","title":"協作速查表","group":"參考資料","kind":"print","description":"第二次上課的分支、合併請求與衝突流程。可列印成一張 A4。","keywords":"速查 列印 A4 branch switch pull push"},
+  {"id":"publish","title":"公開到 GitHub 的原則","group":"參考資料","description":"發表前先與講師確認哪些內容可以公開。","keywords":"github 公開 內部 repo 歷史"}
+]

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{DESCRIPTION}}">
+  <meta name="theme-color" content="#121c2a">
+  <title>{{TITLE}}</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/course.css">
+  <script src="assets/search-data.js" defer></script>
+  <script src="assets/course.js" defer></script>
+</head>
+<body class="{{PAGE_CLASS}}">
+  <a class="skip-link" href="#course-content">跳到教材</a>
+  <aside class="sidebar" id="course-nav" aria-label="課程導覽">
+    <a class="brand" href="index.html">
+      <img src="assets/mark.svg" alt="" width="40" height="40">
+      <span>實驗室 Git 教學</span>
+    </a>
+    <nav aria-label="章節">{{NAV}}</nav>
+    <div class="sidebar-foot"><span>Windows</span><span class="track"></span><span>Linux</span></div>
+  </aside>
+  <button type="button" class="menu-scrim" aria-label="關閉課程導覽" tabindex="-1" hidden></button>
+  <div class="site-main">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <button type="button" class="menu-toggle" aria-label="開啟課程導覽" aria-expanded="false" aria-controls="course-nav">{{MENU_ICON}}</button>
+        <nav class="breadcrumb" aria-label="目前位置">{{BREADCRUMB}}</nav>
+        <button type="button" class="search-trigger" aria-haspopup="dialog">{{SEARCH_ICON}}<span>搜尋指令或章節</span><kbd>/</kbd></button>
+      </div>
+    </header>
+    <main class="page-wrap" id="course-content" tabindex="-1">
+      {{MAIN}}
+      {{PAGER}}
+    </main>
+  </div>
+  <dialog class="search-dialog" aria-labelledby="search-title">
+    <div class="search-top">
+      <label id="search-title" for="course-search">搜尋指令或章節</label>
+      <form method="dialog"><button type="submit" class="search-close" aria-label="關閉搜尋">{{CLOSE_ICON}}</button></form>
+    </div>
+    <div class="search-input">{{SEARCH_ICON}}<input id="course-search" type="search" placeholder="例如 git pull、衝突" autocomplete="off"></div>
+    <p class="search-status" aria-live="polite"></p>
+    <ul class="search-results" aria-label="搜尋結果"></ul>
+  </dialog>
+  <div class="visually-hidden" id="feedback" role="status"></div>
+</body>
+</html>

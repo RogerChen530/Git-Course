@@ -1,0 +1,44 @@
+name: 發布 Git 教學網站
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: 取得教材
+        uses: actions/checkout@v6
+      - name: 設定 Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: 設定 Pages
+        uses: actions/configure-pages@v5
+      - name: 建置與檢查
+        run: |
+          node tools/build.mjs
+          node tools/check.mjs
+      - name: 上傳靜態網站
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+      - name: 發布到 GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

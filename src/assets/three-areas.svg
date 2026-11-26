@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 202">
+  <defs><marker id="arr" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="m1 1 5 3-5 3" fill="none" stroke="#ab562d" stroke-width="1.5"/></marker></defs>
+  <rect x="1" y="1" width="628" height="200" rx="16" fill="#f4f7fa" stroke="#d2dee8" stroke-width="2"/>
+  <g fill="#fff" stroke="#bccbdb" stroke-width="2">
+    <rect x="19" y="48" width="153" height="106" rx="12"/>
+    <rect x="239" y="48" width="153" height="106" rx="12"/>
+    <rect x="459" y="48" width="153" height="106" rx="12" fill="#fff2e8" stroke="#e5b191"/>
+  </g>
+  <g stroke="#ab562d" stroke-width="2" marker-end="url(#arr)"><path d="M177 108h55"/><path d="M397 108h55"/></g>
+  <g text-anchor="middle" font-family="PingFang TC, Microsoft JhengHei, sans-serif" font-size="25" fill="#24364c" font-weight="700">
+    <text x="95" y="109">工作區</text><text x="316" y="109">暫存區</text><text x="535" y="109">版本紀錄</text>
+  </g>
+  <g text-anchor="middle" fill="#99421e" font-family="monospace" font-size="17">
+    <text x="204" y="95">add</text><text x="425" y="95">commit</text>
+  </g>
+</svg>

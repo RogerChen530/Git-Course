@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 202">
+  <defs><marker id="arr" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="m1 1 5 3-5 3" fill="none" stroke="#ab562d" stroke-width="1.5"/></marker></defs>
+  <rect x="1" y="1" width="628" height="200" rx="16" fill="#f4f7fa" stroke="#d2dee8" stroke-width="2"/>
+  <rect x="29" y="38" width="228" height="124" rx="14" fill="#fff" stroke="#bccbdb" stroke-width="2"/>
+  <rect x="373" y="38" width="228" height="124" rx="14" fill="#fff2e8" stroke="#e5b191" stroke-width="2"/>
+  <path d="M266 104h96" stroke="#ab562d" stroke-width="2" marker-end="url(#arr)"/>
+  <g text-anchor="middle" font-family="PingFang TC, Microsoft JhengHei, sans-serif" font-size="25" fill="#24364c" font-weight="700">
+    <text x="143" y="88">本機 repo</text><text x="487" y="88">遠端 repo</text>
+  </g>
+  <g text-anchor="middle" font-family="PingFang TC, Microsoft JhengHei, sans-serif" font-size="19" fill="#4a5e73">
+    <text x="143" y="123">先存進自己的歷史</text><text x="487" y="123">推上去後可以共享</text>
+  </g>
+  <text x="314" y="91" text-anchor="middle" fill="#99421e" font-family="monospace" font-size="22">push</text>
+</svg>

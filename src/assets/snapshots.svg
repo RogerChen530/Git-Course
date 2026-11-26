@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 226">
+  <defs><marker id="arr" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="m1 1 5 3-5 3" fill="none" stroke="#ab562d" stroke-width="1.5"/></marker></defs>
+  <rect x="1" y="1" width="628" height="224" rx="16" fill="#f4f7fa" stroke="#d2dee8" stroke-width="2"/>
+  <path d="M89 167h448" stroke="#ab562d" fill="none" stroke-width="2" marker-end="url(#arr)"/>
+  <g fill="#fff" stroke="#c2d0df" stroke-width="2">
+    <rect x="32" y="37" width="166" height="101" rx="12"/>
+    <rect x="232" y="37" width="166" height="101" rx="12"/>
+    <rect x="432" y="37" width="166" height="101" rx="12" fill="#fff2e8" stroke="#e5b191"/>
+  </g>
+  <g fill="#a84922" stroke="#fff" stroke-width="3"><circle cx="115" cy="167" r="7"/><circle cx="315" cy="167" r="7"/><circle cx="515" cy="167" r="7"/></g>
+  <g text-anchor="middle" font-family="PingFang TC, Microsoft JhengHei, sans-serif" font-size="24" fill="#24364c" font-weight="700">
+    <text x="115" y="83">新增檔案</text><text x="315" y="83">修改檔案</text><text x="515" y="83">刪除檔案</text>
+  </g>
+  <g text-anchor="middle" font-family="monospace" font-size="19" fill="#4a5e73">
+    <text x="115" y="112">commit</text><text x="315" y="112">commit</text><text x="515" y="112">commit</text>
+  </g>
+  <text x="315" y="204" text-anchor="middle" fill="#4a5e73" font-family="PingFang TC, Microsoft JhengHei, sans-serif" font-size="18">版本紀錄</text>
+</svg>
