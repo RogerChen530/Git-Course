@@ -30,7 +30,7 @@ git switch -c "<分支名稱>"
 Switched to a new branch '<分支名稱>'
 ```
 
-**常見錯誤** `a branch named ... already exists`。這個名字已用過。要回到現有分支，執行 `git switch "<分支名稱>"`，省略 `-c`。
+**常見錯誤** `a branch named ... already exists`。這個名字已用過。要回到現有分支，執行 `git switch "<分支名稱>"`，省略 `-c`。若看到 `'switch' is not a git command`，代表這台電腦的 Git 早於 2.23 版，請見實驗室內部平台上的環境說明。
 
 ### git push -u origin
 

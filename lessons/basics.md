@@ -222,6 +222,8 @@ git add analyze.py
 
 **常見錯誤** `pathspec 'analyze.py' did not match any files`。確認檔案已存檔，且目前在正確的資料夾。
 
+在 Windows 上 `add` 時，如果看到 `LF will be replaced by CRLF the next time Git touches it`，這是提醒，不是錯誤。Git 存進版本紀錄的仍是 LF，只有你這台 Windows 電腦上的工作區檔案之後會換成 CRLF。
+
 ### git commit
 
 **用途** 把暫存區的內容存成一個本機版本。
@@ -311,6 +313,25 @@ To <平台網址>/<你的帳號>/<repo 名稱>.git
 ## Linux｜pull 並執行
 
 第一次在 Linux 用同一個 repo 時，先照 [git clone](#git-clone) 取得 repo。切換到 repo 資料夾後，照 [git config user.name](#git-config-user-name) 起的三個設定再做一次，再開始操作。
+
+> [!IMPORTANT]
+> 如果這台 Linux 主機是多人共用同一個系統帳號，請先建立以自己帳號命名的資料夾，在裡面 clone，不要跟其他人的 repo 放在同一層。在共用帳號上，`pull` 和 `push` 都加上 `-c credential.helper=`，避免密碼被存進這個帳號，讓其他人也能使用。
+
+建立並進入自己的資料夾：
+
+```bash
+mkdir -p "<你的帳號>"
+```
+
+```bash
+cd "<你的帳號>"
+```
+
+在共用帳號上取回更新：
+
+```git
+git -c credential.helper= pull
+```
 
 ### git pull
 

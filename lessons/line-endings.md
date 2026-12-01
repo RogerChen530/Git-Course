@@ -7,8 +7,12 @@ Windows 文字檔慣用 CRLF，由 CR（回到行首）和 LF（換到下一行�
 在 Windows 寫的 `.sh`，也就是 shell 指令稿，直接搬到 Linux 執行時，bash 可能會把多出來的 CR 當成指令內容。
 
 ```output
-\r: command not found
+run.sh: line 2: $'date\r': command not found
 ```
+
+`date` 後面黏著一個 CR，bash 把整串 `date\r` 當成指令名稱，所以找不到。只印文字的那幾行看起來正常，是因為多出來的 CR 在終端機上看不見。
+
+如果用 `./run.sh` 執行，第一行的 `#!/usr/bin/env bash` 也會多一個 CR，可能看到 `/usr/bin/env: 'bash\r': No such file or directory`。
 
 ## 用 .gitattributes 指定 LF
 

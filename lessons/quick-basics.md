@@ -16,6 +16,7 @@
 | 在 Windows 送出版本 | `git push` |
 | 這次送出版本時停用密碼輔助程式 | `git -c credential.helper= push` |
 | 開始工作前或到 Linux 時取回更新 | `git pull` |
+| 在多人共用的 Linux 帳號上取回更新 | `git -c credential.helper= pull` |
 | 在 Linux 執行程式 | `python analyze.py` |
 
 ## 檢查與復原
