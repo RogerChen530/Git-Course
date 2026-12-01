@@ -4,7 +4,7 @@
   {"id":"concepts","title":"核心觀念","group":"課程","description":"用三張圖看懂本機、遠端、暫存區與版本紀錄。","keywords":"工作區 暫存區 快照 歷史 commit"},
   {"id":"basics","title":"基本操作","group":"課程","description":"在 Windows 上寫程式，push 到遠端，再到 Linux 主機 pull 並執行。","keywords":"第一次上課 clone config status diff add commit push pull log 密碼 Linux 共用帳號 CRLF"},
   {"id":"keep-out","title":"什麼東西不能 commit","group":"課程","description":"把程式碼放進 repo，把研究資料放在另外的資料區。","keywords":"資料 API key 憑證 .gitignore 檔案大小 git add ."},
-  {"id":"troubleshooting","title":"出錯時怎麼救","group":"課程","description":"先確認改動在哪裡，再選擇怎麼復原。","keywords":"restore amend revert log oneline 拒絕 衝突"},
+  {"id":"troubleshooting","title":"出錯時怎麼救","group":"課程","description":"先確認改動在哪裡，再選擇怎麼復原。","keywords":"restore amend revert log oneline 拒絕 衝突 備份 資料遺失 還原"},
   {"id":"collaboration","title":"協作","group":"課程","description":"開分支、送合併請求，處理兩份改動之間的衝突。","keywords":"第二次上課 branch switch checkout origin conflict merge"},
   {"id":"line-endings","title":"換行字元","group":"課程","description":"讓 Windows 寫的 .sh 在 Linux 上使用 LF。","keywords":"CRLF LF gitattributes command not found"},
   {"id":"extensions","title":"拓展平台","group":"參考資料","description":"按使用風險查閱進階功能。","keywords":"進階 自學 rebase reset push --force"},

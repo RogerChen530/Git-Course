@@ -251,6 +251,8 @@ git commit -m "Add example to check sync"
 
 練習時一次只改一件事。說明寫「為什麼改」。例如為了驗證兩台電腦有同步，這次加一個可執行的範例。
 
+每天結束工作前，記得 push。還沒 push 的 commit 只存在你自己的電腦上，伺服器的備份救不回來。
+
 ## Windows｜push 到遠端
 
 > [!IMPORTANT]

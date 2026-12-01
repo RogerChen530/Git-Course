@@ -33,4 +33,4 @@
 |---|---|---|
 | 查看檔案大小 | `Get-ChildItem analyze.py` | `ls -lh analyze.py` |
 
-研究資料、編譯產物、密碼和 API key 留在 repo 外。需要認證的指令一次只貼一行。
+研究資料、編譯產物、密碼和 API key 留在 repo 外。需要認證的指令一次只貼一行。每天結束工作前 push。
