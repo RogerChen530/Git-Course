@@ -44,6 +44,62 @@ node tools/check.mjs
 
 瀏覽器開啟 `dist/index.html` 就能預覽。兩篇速查表可用「列印 A4」檢查列印版面。請選擇 A4 直向。
 
+## 公開內容的安全規則
+
+這個 repo 和網站都是公開的，任何人都看得到，包括整個 git 歷史和 GitHub Actions 的執行紀錄。
+
+### 不能出現的內容
+
+- 真實的 IP 位址、主機名稱、網址、埠號、帳號名稱、網域、信箱
+- 任何人名
+- 私鑰、憑證、密碼、token
+- 個人家目錄路徑，也就是 `/home/`、`/Users/` 或 Windows 的 `C:\Users` 底下，帶有使用者名稱的路徑
+- 實驗室環境的實際設定。需要時一律寫「請見實驗室內部平台上的環境說明」，範例只用規格裡的代稱
+
+### 截圖
+
+截圖最容易洩漏資訊，而且自動檢查讀不懂圖片的內容。放進 `src/assets/` 的點陣圖（PNG、JPG 等）和 PDF，必須先經過人工審查，並在 `src/assets/reviewed-images.txt` 登記雜湊值，否則建置會失敗。審查時確認：
+
+- 已裁掉網址列、分頁標題、書籤列和工作列
+- 畫面上沒有帳號名稱、真實姓名、repo 名稱、IP 或主機名稱。必要時改用測試帳號重新截圖，或把文字遮掉
+- 圖片改過之後，雜湊值會改變，必須重新審查、重新登記
+
+### 自動檢查
+
+`tools/leak-check.mjs` 會用兩類規則檢查內容：
+
+- **通用規則**：寫在程式裡，例如 IP、帶埠號的網址、電子郵件、站外網址、內部網域、ssh 指令、私鑰、家目錄路徑。規則本身不含任何實驗室資訊。
+- **私有規則**：實驗室的實際名稱和位址，一行一條。**這份清單不能放進 repo**，只存在兩個地方：
+  - 本機的 `~/.config/git-course/denylist.txt`
+  - GitHub repo 的 **Settings → Secrets and variables → Actions** 裡，名稱為 `LEAK_DENYLIST` 的 secret
+
+檢查會在三個時間點執行：
+
+| 時間點 | 檢查範圍 | 作用 |
+|---|---|---|
+| commit 前（本機 hook） | 目前的檔案 | **主要防線。** 內容一旦 push 到公開的 repo，就已經公開了 |
+| push 前（本機 hook） | 整個 git 歷史 | 攔下用 `--no-verify` 略過 commit 檢查的內容 |
+| GitHub Actions 發布前 | 目前的檔案和整個 git 歷史 | 最後一道防線：沒通過就不更新網站。CI 紀錄只會顯示檔案、行號和規則名稱，不會顯示符合的文字 |
+
+每次 clone 這個 repo 之後，都要先啟用本機的 hook：
+
+```text
+git config core.hooksPath tools/hooks
+```
+
+手動檢查：
+
+```text
+node tools/leak-check.mjs
+node tools/leak-check.mjs --history
+```
+
+### 萬一洩漏了
+
+1. 把內容視為已經公開。如果洩漏的是密碼或 token，立刻更換。
+2. 通知講師和實驗室負責人。
+3. 從最新版本移除，並和講師討論是否需要改寫歷史。改寫歷史需要強制 push，只能由講師決定和執行。
+
 ## 部署到 GitHub Pages
 
 1. 把本教材的檔案上傳到獨立的 GitHub repo。包含根目錄的 `.github/` 資料夾。

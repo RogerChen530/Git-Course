@@ -1,0 +1,8 @@
+#!/bin/sh
+# commit 前的洩漏檢查。啟用方式（每個 clone 做一次）：
+#   git config core.hooksPath tools/hooks
+if ! command -v node >/dev/null 2>&1; then
+  echo "洩漏檢查需要 Node.js，請先安裝。" >&2
+  exit 1
+fi
+exec node tools/leak-check.mjs

@@ -1,0 +1,7 @@
+#!/bin/sh
+# push 前檢查整個 git 歷史，攔下用 --no-verify 略過 commit 檢查的內容。
+if ! command -v node >/dev/null 2>&1; then
+  echo "洩漏檢查需要 Node.js，請先安裝。" >&2
+  exit 1
+fi
+exec node tools/leak-check.mjs --history

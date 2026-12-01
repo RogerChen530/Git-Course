@@ -25,12 +25,20 @@ jobs:
     steps:
       - name: 取得教材
         uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
       - name: 設定 Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 22
       - name: 設定 Pages
         uses: actions/configure-pages@v5
+      - name: 洩漏檢查
+        env:
+          LEAK_DENYLIST: ${{ secrets.LEAK_DENYLIST }}
+        run: |
+          node tools/leak-check.mjs
+          node tools/leak-check.mjs --history
       - name: 建置與檢查
         run: |
           node tools/build.mjs

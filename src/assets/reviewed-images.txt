@@ -1,0 +1,4 @@
+# 已人工審查、確認可以公開的點陣圖（PNG、JPG 等）與 PDF。
+# 每一行：sha256 雜湊值、兩個空格、檔案路徑。圖片內容改變後，雜湊值會不同，必須重新審查。
+# 審查時確認圖片裡沒有：網址列、IP 或埠號、帳號名稱、真實姓名、repo 名稱、主機名稱。
+# 新增方式（macOS）：shasum -a 256 src/assets/檔名.png >> src/assets/reviewed-images.txt
