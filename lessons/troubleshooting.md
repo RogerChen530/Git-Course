@@ -35,9 +35,9 @@ git restore analyze.py
 （成功時通常沒有輸出。再次執行 git status 確認。）
 ```
 
-**常見錯誤** `pathspec ... did not match any file(s) known to git`。檢查路徑。這個例子需要已被 Git 追蹤的檔案。若看到 `'restore' is not a git command`，代表這台電腦的 Git 早於 2.23 版，請見實驗室內部平台上的環境說明。
+**常見錯誤** `pathspec ... did not match any file(s) known to git`。檢查路徑。這個例子需要已被 Git 追蹤的檔案。若看到 `'restore' is not a git command`，代表這台電腦的 Git 早於 2.23 版。舊版改用 `git checkout -- analyze.py`，效果相同。
 
-已放進暫存區的改動，先用 `git restore --staged analyze.py` 退出暫存區。此時檔案內容仍留在工作區，可以再決定要保留或還原。
+已放進暫存區的改動，先用 `git restore --staged analyze.py` 退出暫存區。此時檔案內容仍留在工作區，可以再決定要保留或還原。Git 早於 2.23 版時改用 `git reset HEAD analyze.py`。
 
 ## push 被拒絕
 

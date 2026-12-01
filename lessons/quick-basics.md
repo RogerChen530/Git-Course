@@ -33,4 +33,6 @@
 |---|---|---|
 | 查看檔案大小 | `Get-ChildItem analyze.py` | `ls -lh analyze.py` |
 
+Git 早於 2.23 版時，`git restore analyze.py` 改用 `git checkout -- analyze.py`。
+
 研究資料、編譯產物、密碼和 API key 留在 repo 外。需要認證的指令一次只貼一行。每天結束工作前 push。

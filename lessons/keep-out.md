@@ -66,7 +66,7 @@ git add .
 （成功時通常沒有輸出。可用 git status 看有哪些檔案進了暫存區。）
 ```
 
-**常見錯誤** 發現多加了檔案。先停在 commit 前，用 `git status` 確認暫存內容。用 `git restore --staged analyze.py` 可讓指定檔案退出暫存區，工作區內容會保留。
+**常見錯誤** 發現多加了檔案。先停在 commit 前，用 `git status` 確認暫存內容。用 `git restore --staged analyze.py` 可讓指定檔案退出暫存區，工作區內容會保留。Git 早於 2.23 版時改用 `git reset HEAD analyze.py`。
 
 平常用 `git add analyze.py` 這種寫法，只把確認過的檔案加進去。
 

@@ -10,6 +10,8 @@
 | 後續把 commit 送到對應的遠端分支 | `git push` |
 | 取回遠端更新 | `git pull` |
 
+Git 早於 2.23 版時，`git switch -c` 改用 `git checkout -b`，`git switch` 改用 `git checkout`。
+
 **平台操作**。開合併請求 → 看差異、留言 → 合併。先確認來源分支和目標分支。
 
 ## 解決衝突
